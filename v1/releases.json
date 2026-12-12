@@ -1,0 +1,45 @@
+{
+ "channels": {
+  "stable": {
+   "version": "1.13.1001",
+   "commit": "da5dd7a970ac708ded9f4cf5a015dd41333e3604",
+   "runtime_min": 1,
+   "notes": "",
+   "published_at": "2026-12-12T20:26:37Z",
+   "layer": {
+    "url": "/v1/layer/code-1.13.1001-open.tar.gz",
+    "sha256": "1e00ae56cc6f9f0f9cee18919711d3119488b9cce329c5f3250c192bb1916710",
+    "size": 17219908
+   }
+  }
+ },
+ "runtime": {
+  "current": 2,
+  "shells": {
+   "linux-arm64": {
+    "url": "https://github.com/sanchopanda/hub-fork-dist/releases/download/v1.13.1001/agents-hub-v1.13.1001-open-linux-arm64.tar.gz",
+    "sha256": "5d0e6bb6ca2fd677dc898a21555fb8e54ccca8352b9bd5a9e59da6162ff162a9",
+    "size": 125045045,
+    "runtime": 2
+   },
+   "linux-x64": {
+    "url": "https://github.com/sanchopanda/hub-fork-dist/releases/download/v1.13.1001/agents-hub-v1.13.1001-open-linux-x64.tar.gz",
+    "sha256": "0822b711e50a5d318a57d024b7de213311a0f0d33b9c3039d5238eacb360ffde",
+    "size": 132012041,
+    "runtime": 2
+   },
+   "mac-arm64": {
+    "url": "https://github.com/sanchopanda/hub-fork-dist/releases/download/v1.13.1001/agents-hub-v1.13.1001-open-mac-arm64.tar.gz",
+    "sha256": "92bde18452012849901bd052976de4111572c3011a70735dc36ba6411262f96d",
+    "size": 183914411,
+    "runtime": 2
+   },
+   "mac-x64": {
+    "url": "https://github.com/sanchopanda/hub-fork-dist/releases/download/v1.13.1001/agents-hub-v1.13.1001-open-mac-x64.tar.gz",
+    "sha256": "448f9a1af00409193abe087d95ae20028d060fb21810349757d51ab10b080e7f",
+    "size": 190540885,
+    "runtime": 2
+   }
+  }
+ }
+}
